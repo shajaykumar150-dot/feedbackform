@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Feedback Form</title>
+  <style>
+    body { font-family: Arial; background: #f4f4f4; }
+    .container { width: 400px; margin: auto; padding: 20px; background: #fff; border-radius: 10px; }
+    input, textarea { width: 100%; padding: 10px; margin: 5px 0; }
+    button { background: #007bff; color: #fff; padding: 10px; border: none; cursor: pointer; }
+    button:hover { background: #0056b3; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Feedback Form</h2>
+    <form action="submit.php" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" placeholder="Your Feedback" required></textarea>
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+</body>
+</html>
